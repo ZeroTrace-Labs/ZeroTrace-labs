@@ -13,13 +13,13 @@
 
 ## `About`
 
-Student on the **ICM Level 5 Diploma in Computer Science and Cyber Security**, based in Kenya. I turn each unit of the course into a hands-on project: security operations, network analysis, secure and tested software. Every project is documented with its method, findings and fixes.
+Cyber security and computer science practitioner (**ICM Level 5 Diploma in Computer Science and Cyber Security**), based in Kenya. I put each unit of the diploma into practice through hands-on projects: security operations, network analysis, secure and tested software. Every project is documented with its method, findings and fixes.
 
 **Aiming for:** entry-level roles in security operations (SOC analyst), junior security analysis and secure software.
 
-## `Coursework in practice`
+## `Diploma units in practice`
 
-| Course unit | Where I apply it |
+| Diploma unit | Where I apply it |
 |---|---|
 | **Computer Security** | [Home SOC Lab](https://github.com/ZeroTrace-Labs/Home-SOC-Lab): detecting attacks with Wazuh and Suricata and scanning with OpenVAS. [WebShield](https://github.com/ZeroTrace-Labs/Penetration-Testing-dashboard): web application security assessment. |
 | **Computer Systems** | Linux virtual machines, gateways, NAT and routing in the SOC lab, and packet-level protocol analysis in [Wireshark Traffic Analysis](https://github.com/ZeroTrace-Labs/WireShark-Traffic-Analyzer). |
