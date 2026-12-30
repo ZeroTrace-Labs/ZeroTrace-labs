@@ -6,6 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=googlechrome&logoColor=22D3EE)](https://zerotrace-labs.github.io/PORTFOLIO/)
 [![GitHub](https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/ZeroTrace-Labs)
+![Open to work](https://img.shields.io/badge/OPEN_TO_WORK-10B981?style=for-the-badge)
 
 </div>
 
@@ -15,7 +16,7 @@
 
 Cyber security and computer science practitioner (**ICM Level 5 Diploma in Computer Science and Cyber Security**), based in Kenya. I put each unit of the diploma into practice through hands-on projects: security operations, network analysis, secure and tested software. Every project is documented with its method, findings and fixes.
 
-**Aiming for:** entry-level roles in security operations (SOC analyst), junior security analysis and secure software.
+> 🟢 **Open to work:** entry-level roles in security operations (SOC analyst), junior security analysis and secure software. The quickest way to reach me is through my [portfolio](https://zerotrace-labs.github.io/PORTFOLIO/).
 
 ## `Diploma units in practice`
 
