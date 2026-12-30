@@ -13,7 +13,18 @@
 
 ## `About`
 
-Computer Science and Cyber Security student in Kenya, building hands-on projects in security operations, network analysis and AI-assisted tooling. Each project is documented with its method, findings and fixes.
+Student on the **ICM Level 5 Diploma in Computer Science and Cyber Security**, based in Kenya. I turn each unit of the course into a hands-on project: security operations, network analysis, secure and tested software. Every project is documented with its method, findings and fixes.
+
+**Aiming for:** entry-level roles in security operations (SOC analyst), junior security analysis and secure software.
+
+## `Coursework in practice`
+
+| Course unit | Where I apply it |
+|---|---|
+| **Computer Security** | [Home SOC Lab](https://github.com/ZeroTrace-Labs/Home-SOC-Lab): detecting attacks with Wazuh and Suricata and scanning with OpenVAS. [WebShield](https://github.com/ZeroTrace-Labs/Penetration-Testing-dashboard): web application security assessment. |
+| **Computer Systems** | Linux virtual machines, gateways, NAT and routing in the SOC lab, and packet-level protocol analysis in [Wireshark Traffic Analysis](https://github.com/ZeroTrace-Labs/WireShark-Traffic-Analyzer). |
+| **Software Testing** | [ohlc-data-validator](https://github.com/ZeroTrace-Labs/ohlc-data-validator): a Python library with unit tests, automated CI runs and pull-request review before every merge. |
+| **Computer Science** | Algorithms and data handling in Python: [Network Traffic Analyzer](https://github.com/ZeroTrace-Labs/network-traffic-analyzer) and [CyberShield](https://github.com/ZeroTrace-Labs/AI-powered-CyberSecurity-Threat-Analyzer). |
 
 ## `Featured projects`
 
@@ -23,6 +34,7 @@ Computer Science and Cyber Security student in Kenya, building hands-on projects
 | [**Home SOC Lab**](https://github.com/ZeroTrace-Labs/Home-SOC-Lab) | Wazuh SIEM, Suricata NIDS and OpenVAS scanning in a documented virtual lab. |
 | [**CyberShield**](https://github.com/ZeroTrace-Labs/AI-powered-CyberSecurity-Threat-Analyzer) | AI-assisted phishing and threat analyzer. [Live demo](https://cybershield-threat-analyzer.onrender.com) |
 | [**Network Traffic Analyzer**](https://github.com/ZeroTrace-Labs/network-traffic-analyzer) | Real-time mini NIDS with a live dashboard, built with Python and Scapy. |
+| [**ohlc-data-validator**](https://github.com/ZeroTrace-Labs/ohlc-data-validator) | Tested Python library that checks market-data quality (duplicates, gaps, bad prices). |
 
 ## `Tools`
 
